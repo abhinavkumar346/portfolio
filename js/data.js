@@ -135,11 +135,11 @@ window.DATA = {
   ],
 
   art: [
-    { src: "assets/art/sketch-1-portrait-graphite.jpg", w: 2576, h: 1932, n: "No. 1", time: "Approximately 7 hours", medium: "Graphite on paper",
+    { src: "assets/art/sketch-1-portrait-graphite.jpg", w: 2576, h: 1932, n: "No. 1", time: "Approximately 5 hours", medium: "Graphite on paper",
       alt: "Graphite portrait sketch of a young woman glancing sideways with a slight smile" },
-    { src: "assets/art/sketch-2-portrait-graphite.jpg", w: 1932, h: 2576, n: "No. 2", time: "Approximately 4 hours", medium: "Graphite on paper",
+    { src: "assets/art/sketch-2-portrait-graphite.jpg", w: 1932, h: 2576, n: "No. 2", time: "Approximately 3 hours", medium: "Graphite on paper",
       alt: "Graphite portrait sketch of a woman with pinned-back wavy hair against a dark, softly shaded background" },
-    { src: "assets/art/sketch-3-portrait-graphite.jpg", w: 1932, h: 2576, n: "No. 3", time: "Approximately 10 hours", medium: "Graphite on paper",
+    { src: "assets/art/sketch-3-portrait-graphite.jpg", w: 1932, h: 2576, n: "No. 3", time: "Approximately 6 hours", medium: "Graphite on paper",
       alt: "Graphite portrait sketch of a woman's face seen at an angle, with detailed eyes and deep shaded hair" },
   ],
 
