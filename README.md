@@ -1,6 +1,6 @@
 <div align="center">
 
-# Abhinav Kumar — Portfolio Website: An Apple-Inspired, Zero-Dependency Static Site with Layout-Aware Animation
+# Abhinav Kumar — Portfolio Website: Zero-Dependency Static Site with Layout-Aware Animation
 
 </div>
 
