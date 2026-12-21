@@ -115,18 +115,6 @@ window.DATA = {
       repo: "https://github.com/abhinavkumar346/Movie-recommendation-system",
       more: ["A Streamlit app that recommends similar movies from a precomputed similarity matrix, with fuzzy matching of titles.",
              "Movie posters are fetched in real time from the TMDB API."] },
-    { name: "Audio Noise Remover", icon: "flask.svg",
-      short: "Upload audio, get a cleaned version back using spectral gating.",
-      tech: ["Python","Flask","NumPy","Librosa","SciPy","SoundFile","HTML","CSS","JavaScript"],
-      repo: "https://github.com/abhinavkumar346/noise_remover_app",
-      more: ["A Flask web app that estimates the noise floor from the first 0.5 seconds, builds a spectral mask from the STFT, smooths it with a median filter and reconstructs the audio.",
-             "Audio is processed in memory and returned as a WAV download. It works best on stationary background noise."] },
-    { name: "Calculator App", icon: "flask.svg",
-      short: "iPhone-style web calculator with server-side calculations.",
-      tech: ["Python","Flask","JavaScript","HTML","CSS"],
-      repo: "https://github.com/abhinavkumar346/calculator_app",
-      more: ["Supports arithmetic, trigonometric functions in degrees and square roots, with full keyboard support.",
-             "Calculations run through a /calculate API endpoint, with error handling for division by zero, invalid input and negative square roots."] },
   ],
 
   art: [
