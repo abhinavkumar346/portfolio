@@ -22,8 +22,9 @@
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero-2ea44f?style=flat&logo=npm&logoColor=white&labelColor=161b22)
 ![Contact Form](https://img.shields.io/badge/Contact%20Form-FormSubmit-ef4444?style=flat&logo=maildotru&logoColor=white&labelColor=161b22)
 ![Accessibility](https://img.shields.io/badge/Accessibility-ARIA%20%2B%20Keyboard-0071e3?style=flat&logo=w3c&logoColor=white&labelColor=161b22)
-![GitHub](https://img.shields.io/badge/GitHub-abhinavkumar346-181717?style=flat&logo=github&logoColor=white&labelColor=161b22)
 
+
+[![Live Site](https://img.shields.io/badge/Live%20Site-Visit%20Portfolio-0071e3?style=flat&logo=googlechrome&logoColor=white&labelColor=161b22)](https://abhinavkumar346.github.io/portfolio/)
 </div>
 
 ---
