@@ -116,7 +116,7 @@
       h("div", { class: "actions" },
         h("button", { class: "btn btn--sm", text: "View certificate", "aria-label": "View certificate: " + c.title,
           onclick: () => Modal.open(c.title, viewer(c.image, "Certificate of completion: " + c.title + ", " + c.issuer, "72vh"),
-            h("div", { class: "meta" }, ext(c.pdf, "Open original PDF")))}),
+            c.pdf ? h("div", { class: "meta" }, ext(c.pdf, "Open original PDF")) : "")}),
         ext(c.verify, "Verify ↗")))));
 
   const projectCard = (p) => h("article", { class: "card card--proj", "aria-label": p.name },
