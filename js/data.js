@@ -77,6 +77,10 @@ window.DATA = {
       blurb: "Custom training loops and distributed training in TensorFlow.",
       image: "assets/certs/custom-distributed-training-tensorflow.png", pdf: "assets/certs/custom-distributed-training-tensorflow.pdf",
       verify: "https://www.coursera.org/account/accomplishments/records/VJQE97AP43P2" },
+    { title: "Advanced Computer Vision with TensorFlow", issuer: "DeepLearning.AI · Coursera", date: "Dec 24, 2026",
+      blurb: "Computer vision with TensorFlow: object detection, image segmentation and model interpretability.",
+      image: "assets/certs/advanced-computer-vision-tensorflow.png", pdf: "assets/certs/advanced-computer-vision-tensorflow.pdf",
+      verify: "https://www.coursera.org/account/accomplishments/verify/DRIHBLWRVV1C" },
   ],
 
   // Taken from the repositories and their READMEs. No project thumbnails were supplied,
