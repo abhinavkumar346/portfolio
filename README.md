@@ -132,7 +132,7 @@ Both scripts are loaded with plain `<script src>` tags at the end of `<body>` (`
 | Education | `#education` | KIIT and Radiant International School cards. KIIT opens a **semester-grades timeline**; the school card opens **Class X / XII marks tables**. |
 | Skills | `#skills` | Five expandable category cards (Programming, Machine Learning, Deep Learning, Computer Vision, Web Design) that reveal technology logos. |
 | Projects | `#projects` | Eight project cards sourced from GitHub (Saarthi drowsiness detection, U-Net pet segmentation, bird bounding-box regressor, house-price prediction, movie recommender, audio noise remover, calculator app, and one placeholder repository awaiting a README). Each opens a details dialog. |
-| Certifications | `#certifications` | Four Coursera certificates (DeepLearning.AI and Google) with an in-page viewer, original PDF and verification link. |
+| Certifications | `#certifications` | Five Coursera certificates (DeepLearning.AI and Google) with an in-page viewer, original PDF and verification link. |
 | Beyond Engineering | `#art` | A three-image graphite portrait gallery with a lightbox, a collapsible essay and a "what art taught me about engineering" grid. |
 | Profiles | `#profiles` | LinkedIn, LeetCode and GitHub cards. |
 | Interests | `#interests` | Reading, films, anime, new technologies, embedded systems and other engineering fields. |
